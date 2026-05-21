@@ -6,9 +6,9 @@
     "backend"
   ],
   "scripts": {
-    "dev:frontend": "npm run dev --workspace=frontend",
-    "dev:backend": "npm run dev --workspace=backend",
-    "dev": "npm run dev --workspaces --if-present",
+    "dev:frontend": "node init && npm run dev --workspace=frontend",
+    "dev:backend": "node init && npm run dev --workspace=backend",
+    "dev": "node init && npm run dev --workspaces --if-present",
     "install:all": "npm install"
   }
 }
